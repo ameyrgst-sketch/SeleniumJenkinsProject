@@ -3,13 +3,6 @@ pipeline {
 
     stages {
 
-        stage('Checkout') {
-            steps {
-                git branch: 'main',
-                    url: 'https://github.com/ameyrgst-sketch/SeleniumJenkinsProject.git'
-            }
-        }
-
         stage('Check Python') {
             steps {
                 bat 'python --version'
